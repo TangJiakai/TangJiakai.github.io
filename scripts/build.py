@@ -415,7 +415,7 @@ gallery_items=json.loads((ROOT/'data/gallery.json').read_text())
 gallery_groups=[]
 gallery_links=[]
 album_labels={"CCF YOCSEF · Jinan":"YOCSEF", "KDD 2026 · Jeju Island":"KDD 2026", "KDD 2024 · Barcelona":"KDD 2024", "Singapore · NUS":"NUS", "Everyday Memories":"Everyday", "Jeju Island":"Jeju", "Pingtan · Fujian":"Pingtan", "Spain":"Spain"}
-for category,label,description in [('academic','Academic Moments','Talks, conferences, and research gatherings.'),('life','Life','Moments beyond research.')]:
+for category,label,description in [('academic','Academic Moments','Talks, conferences, and research gatherings.')]:
     albums={}
     for photo in (p for p in gallery_items if p['category']==category):
         albums.setdefault(photo.get('album',label),[]).append(photo)
@@ -439,7 +439,7 @@ for category,label,description in [('academic','Academic Moments','Talks, confer
         gallery_groups.append(f'<section class="gallery-group" id="{category}" aria-label="Life">{content}</section>')
     else:
         gallery_groups.append(f'<section class="gallery-group" id="{category}"><h3>{label}</h3><p class="muted">{description}</p>{content}</section>')
-gallery_body='<section id="gallery" aria-labelledby="gallery-title"><h2 id="gallery-title"><span aria-hidden="true">📷</span> Gallery</h2><p class="page-intro">A collection of academic and everyday moments.</p></section>'+'<nav class="section-nav floating-nav gallery-nav" aria-label="Photo albums">'+''.join(gallery_links)+'</nav>'+''.join(gallery_groups)
+gallery_body='<section id="gallery" aria-labelledby="gallery-title"><h2 id="gallery-title"><span aria-hidden="true">📷</span> Gallery</h2><p class="page-intro">A collection of academic and research moments.</p></section>'+'<nav class="section-nav floating-nav gallery-nav" aria-label="Photo albums">'+''.join(gallery_links)+'</nav>'+''.join(gallery_groups)
 gallery_body+='''<dialog class="photo-viewer" aria-label="Photo viewer"><button type="button" class="photo-close" aria-label="Close photo">×</button><figure><img alt=""><figcaption></figcaption></figure></dialog>'''
 
 pages={
