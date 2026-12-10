@@ -8,21 +8,22 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: write
-  pages: write
-  id-token: write
+  contents: read
 
 concurrency:
   group: homepage-publish
   cancel-in-progress: false
 
 jobs:
-  publish:
+  build:
+    name: Build and upload homepage
     runs-on: ubuntu-latest
     timeout-minutes: 10
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+    permissions:
+      contents: write
+      pages: read
+    outputs:
+      artifact_name: ${{ steps.artifact.outputs.name }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -56,9 +57,33 @@ jobs:
           cp -R assets _site/assets
           cp data/scholar.json _site/data/scholar.json
       - uses: actions/configure-pages@v5
-      - uses: actions/upload-pages-artifact@v3
+      # A full rerun must not leave multiple artifacts with the same name.
+      - name: Name this build's Pages artifact
+        id: artifact
+        env:
+          ARTIFACT_NAME: github-pages-${{ github.run_id }}-${{ github.run_attempt }}
+        run: echo "name=$ARTIFACT_NAME" >> "$GITHUB_OUTPUT"
+      - uses: actions/upload-pages-artifact@v4
         with:
+          name: ${{ steps.artifact.outputs.name }}
           path: _site
+
+  deploy:
+    name: Deploy homepage to GitHub Pages
+    # Finish the upload job before deployment queries the artifact service.
+    needs: build
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
       - name: Publish GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
+        with:
+          # Use the successful build's output, including on deploy-only reruns.
+          artifact_name: ${{ needs.build.outputs.artifact_name }}
