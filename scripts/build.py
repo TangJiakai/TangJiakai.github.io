@@ -28,7 +28,16 @@ for category, heading in [('research','Research Awards'),('university','Scholars
         if award['highlight']: title=f'<strong class="award-text">{title}</strong>'
         chinese=f'<span class="honor-cn" lang="zh-CN">{esc(award["chinese"])}</span>' if award['chinese'] else ''
         summary=f'<span class="honor-detail">{esc(award["summary"])}</span>' if award.get("summary") else ""
-        honor_rows.append((award['highlight'] or category!='university',f'<li><span class="date">{esc(award["date"])}</span><div>{title}{chinese}<span class="honor-detail">{esc(award["detail"])}</span>{summary}</div></li>'))
+        certificate=''
+        if award.get('certificate'):
+            pdf=esc(award['certificate'],quote=True)
+            preview=''
+            if award.get('certificate_preview'):
+                src=esc(award['certificate_preview'],quote=True)
+                alt=esc(f"Certificate for {award['title']}",quote=True)
+                preview=f'<img src="{src}" alt="{alt}" width="720" height="508" loading="lazy" decoding="async">'
+            certificate=f'<details class="award-certificate"><summary>Award certificate</summary><a class="certificate-preview" href="{pdf}">{preview}<span>Open certificate (PDF)</span></a></details>'
+        honor_rows.append((award['highlight'] or category!='university',f'<li><span class="date">{esc(award["date"])}</span><div>{title}{chinese}<span class="honor-detail">{esc(award["detail"])}</span>{summary}{certificate}</div></li>'))
     # Highlighted university honors stay visible; the rest fold into a disclosure.
     shown=''.join(row for visible,row in honor_rows if visible)
     folded=[row for visible,row in honor_rows if not visible]

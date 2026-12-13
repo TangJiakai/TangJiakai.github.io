@@ -9,6 +9,12 @@
     "first": true,
     "year": 2026,
     "award": "SIGIR-AP 2026 GRIT Workshop Best Paper",
+    "resources": [
+      {
+        "label": "Award Certificate",
+        "url": "assets/awards/recgpt-v3-grit-2026-best-paper.pdf"
+      }
+    ],
     "deployed": true,
     "selected": 1,
     "short": "RecGPT-V3",

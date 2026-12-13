@@ -172,6 +172,10 @@ main { min-width:0; }
 .honor-group-title { font-size:18px; color:var(--link); margin:0 0 16px; }
 .honor-cn { margin-left:9px; color:#626d78; font-size:14px; }
 .honor-detail { display:block; color:#626d78; font-size:14px; margin-top:1px; }
+.award-certificate { margin-top:6px; }
+.award-certificate summary { cursor:pointer; width:fit-content; }
+.certificate-preview { display:block; width:min(100%, 420px); margin-top:8px; }
+.certificate-preview img { display:block; max-width:100%; height:auto; border-radius:6px; margin-bottom:4px; }
 .experience-list li { margin:22px 0; }
 .education-list li { margin:22px 0; }
 .school { display:grid; grid-template-columns:minmax(0,1fr) 112px; column-gap:24px; min-width:0; }

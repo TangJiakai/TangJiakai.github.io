@@ -34,7 +34,7 @@ python3 scripts/update_scholar.py
 python3 scripts/build.py
 ```
 
-Certificate scans are not published. The additional award titles and dates were transcribed from the owner's supplied certificates; student identifiers and certificate numbers are excluded.
+Private scholarship certificate scans are not published. The additional award titles and dates were transcribed from the owner's supplied certificates; student identifiers and certificate numbers are excluded.
 
 ## Local preview
 
@@ -57,7 +57,7 @@ Open http://127.0.0.1:8765/.
 
 The organization is inspired by [Changle Qu's academic homepage](https://quchangle1.github.io/): a profile sidebar and a readable sequence of biography, news, publications, honors, education, experience, and service. The implementation and styling here are original; no third-party template code or photographs were copied.
 
-Public-facing academic information and the owner-authorized Chinese CV are included. The CV is available at `assets/Jiakai-Tang-CV.pdf`; replace this file when a new version is supplied. Scholarship forms, award certificates, and recommendation letters are not part of this repository.
+Public-facing academic information and the owner-authorized Chinese CV are included. The CV is available at `assets/Jiakai-Tang-CV.pdf`; replace this file when a new version is supplied. Private scholarship forms, scholarship certificates, and recommendation letters are not part of this repository. The owner-authorized GRIT Best Paper certificate for RecGPT-V3 is kept in `assets/awards/`. Its PDF is linked from Research Awards and Publications.
 
 ## Metric badges
 
