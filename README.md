@@ -57,7 +57,7 @@ Open http://127.0.0.1:8765/.
 
 The organization is inspired by [Changle Qu's academic homepage](https://quchangle1.github.io/): a profile sidebar and a readable sequence of biography, news, publications, honors, education, experience, and service. The implementation and styling here are original; no third-party template code or photographs were copied.
 
-Public-facing academic information and the owner-authorized Chinese CV are included. The CV is available at `assets/Jiakai-Tang-CV.pdf`; replace this file when a new version is supplied. Private scholarship forms, scholarship certificates, and recommendation letters are not part of this repository. The owner-authorized GRIT Best Paper certificate for RecGPT-V3 is kept in `assets/awards/`. Its PDF is linked from Research Awards and Publications.
+Public-facing academic information and the owner-authorized Chinese CV are included. The CV is available at `assets/Jiakai-Tang-CV.pdf`; replace this file when a new version is supplied. Private scholarship forms, scholarship certificates, and recommendation letters are not part of this repository. The owner-authorized GRIT Best Paper certificate for RecGPT-V3 is kept in `assets/awards/`. Its PDF is linked from Research Awards.
 
 ## Metric badges
 
