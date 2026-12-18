@@ -45,14 +45,14 @@
     "website": "https://hcrs2027.github.io/"
   },
   {
-    "venue": "arXiv 2026",
-    "badge": "Preprint",
+    "venue": "ICLR 2027",
+    "badge": "",
     "title": "UserArena: Benchmarking Interactive User Simulation for Long-Horizon Shopping Agents",
     "authors": "Jujia Zhao†, Jiakai Tang†, Jing Yu†, Wen Chen, Jian Wu, Han Zhu, Fei Sun, Suzan Verberne, Zhaochun Ren",
     "link": "https://arxiv.org/abs/2610.30932",
     "id": "paper-4",
     "first": true,
-    "year": 2026,
+    "year": 2027,
     "award": "",
     "resources": [
       {
@@ -199,14 +199,14 @@
     "short": "PSD"
   },
   {
-    "venue": "arXiv 2026",
-    "badge": "Preprint",
+    "venue": "ICLR 2027",
+    "badge": "",
     "title": "LoopCTR: Unlocking the Loop Scaling Power for Click-Through Rate Prediction",
     "authors": "Jiakai Tang, Runfeng Zhang, Weiqiu Wang, Yifei Liu, Chuan Wang, Xu Chen, Yeqiu Yang, Jian Wu, Yuning Jiang, Bo Zheng",
     "link": "https://arxiv.org/abs/2604.19550",
     "id": "paper-15",
     "first": true,
-    "year": 2026,
+    "year": 2027,
     "award": "",
     "selected": 8,
     "short": "LoopCTR",

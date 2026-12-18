@@ -289,6 +289,7 @@ html=f'''<!doctype html>
     <section id="news" aria-labelledby="news-title">
       <h2 id="news-title"><span aria-hidden="true">🔥</span> News</h2>
       <ul class="news-list">
+        <li><time datetime="2026-12">2026.12</time><span><span class="news-celebration" aria-hidden="true">🎉</span> <a href="publications.html#paper-15">LoopCTR</a> (<strong>first author</strong>) and <a href="publications.html#paper-4">UserArena</a> (<strong>co-first author</strong>) were accepted to <strong>ICLR 2027</strong>.</span></li>
         <li><time datetime="2026-12">2026.12</time><span><span class="news-celebration" aria-hidden="true">🎉</span> <strong>RecGPT-V3</strong> received the <span class="award-text">🏆 SIGIR-AP GRIT Workshop Best Paper</span> award.</span></li>
         <li><time datetime="2026-12">2026.12</time><span><span class="news-celebration" aria-hidden="true">🎉</span> Received my fourth <strong>National Scholarship</strong>.</span></li>
         <li><time datetime="2026-11">2026.11</time><span><span class="news-celebration" aria-hidden="true">🎉</span> <a href="publications.html#paper-14">Learning from the Future: Privileged Self-Distillation for Sequential Recommendation (PSD)</a> (<strong>first author</strong>) was accepted to <strong>KDD 2027</strong>.</span></li>
@@ -355,7 +356,7 @@ html=f'''<!doctype html>
         {''.join(review_rows)}
       </div>
     </section>
-    <footer><span>© 2026 Jiakai Tang · Last updated October 24, 2026</span><a href="#about">Back to top ↑</a></footer>
+    <footer><span>© 2026 Jiakai Tang · Last updated December 18, 2026</span><a href="#about">Back to top ↑</a></footer>
   </main>
 </div>
 </body>
@@ -473,6 +474,6 @@ for filename,(label,body,description) in pages.items():
     ]:
         page=re.sub(pattern,lambda _,replacement=replacement:replacement,page)
     (ROOT/filename).write_text(page)
-urls=''.join('<url><loc>https://tangjiakai.github.io/'+('' if filename=='index.html' else filename)+'</loc><lastmod>2026-10-24</lastmod></url>' for filename in pages)
+urls=''.join('<url><loc>https://tangjiakai.github.io/'+('' if filename=='index.html' else filename)+'</loc><lastmod>2026-12-18</lastmod></url>' for filename in pages)
 (ROOT/'sitemap.xml').write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+urls+'</urlset>\n')
 print(f'Built {len(pages)} pages: {len(papers)} publications, {len(patents)} patents, {len(gallery_items)} photos.')
