@@ -9,7 +9,7 @@
   },
   "paper-4": {
     "source": "arXiv 2610.30932",
-    "bibtex": "@misc{zhao2026userarenabenchmarkinginteractiveuser,\n      title={UserArena: Benchmarking Interactive User Simulation for Long-Horizon Shopping Agents}, \n      author={Jujia Zhao and Jiakai Tang and Jing Yu and Wen Chen and Jian Wu and Han Zhu and Fei Sun and Suzan Verberne and Zhaochun Ren},\n      year={2026},\n      eprint={2610.30932},\n      archivePrefix={arXiv},\n      primaryClass={cs.IR},\n      url={https://arxiv.org/abs/2610.30932}, \n}"
+    "bibtex": "@misc{zhao2026userarenabenchmarkinginteractiveuser,\n      title={UserArena: Benchmarking Interactive User Simulation for Long-Horizon Shopping Agents}, \n      author={Jujia Zhao and Jiakai Tang and Jing Yu and Wen Chen and Jian Wu and Han Zhu and Fei Sun and Suzan Verberne and Zhaochun Ren},\n      year={2026},\n      eprint={2610.30932},\n      archivePrefix={arXiv},\n      primaryClass={cs.IR},\n      url={https://arxiv.org/abs/2610.30932},\n      note={Accepted at ICLR 2027},\n}"
   },
   "paper-5": {
     "source": "DOI 10.1145/3846382",
@@ -41,11 +41,11 @@
   },
   "paper-14": {
     "source": "arXiv 2607.27055",
-    "bibtex": "@misc{tang2026learningfutureprivilegedselfdistillation,\n      title={Learning from the Future: Privileged Self-Distillation for Sequential Recommendation},\n      author={Jiakai Tang and Yang Zhang and See-Kiong Ng and Xu Chen and Wen Chen and Jian Wu and Han Zhu},\n      year={2026},\n      eprint={2607.27055},\n      archivePrefix={arXiv},\n      primaryClass={cs.IR},\n      url={https://arxiv.org/abs/2607.27055},\n}"
+    "bibtex": "@misc{tang2026learningfutureprivilegedselfdistillation,\n      title={Learning from the Future: Privileged Self-Distillation for Sequential Recommendation},\n      author={Jiakai Tang and Yang Zhang and See-Kiong Ng and Xu Chen and Wen Chen and Jian Wu and Han Zhu},\n      year={2026},\n      eprint={2607.27055},\n      archivePrefix={arXiv},\n      primaryClass={cs.IR},\n      url={https://arxiv.org/abs/2607.27055},\n      note={Accepted at KDD 2027},\n}"
   },
   "paper-15": {
     "source": "arXiv 2604.19550",
-    "bibtex": "@misc{tang2026loopctrunlockingloopscaling,\n      title={LoopCTR: Unlocking the Loop Scaling Power for Click-Through Rate Prediction}, \n      author={Jiakai Tang and Runfeng Zhang and Weiqiu Wang and Yifei Liu and Chuan Wang and Xu Chen and Yeqiu Yang and Jian Wu and Yuning Jiang and Bo Zheng},\n      year={2026},\n      eprint={2604.19550},\n      archivePrefix={arXiv},\n      primaryClass={cs.IR},\n      url={https://arxiv.org/abs/2604.19550}, \n}"
+    "bibtex": "@misc{tang2026loopctrunlockingloopscaling,\n      title={LoopCTR: Unlocking the Loop Scaling Power for Click-Through Rate Prediction}, \n      author={Jiakai Tang and Runfeng Zhang and Weiqiu Wang and Yifei Liu and Chuan Wang and Xu Chen and Yeqiu Yang and Jian Wu and Yuning Jiang and Bo Zheng},\n      year={2026},\n      eprint={2604.19550},\n      archivePrefix={arXiv},\n      primaryClass={cs.IR},\n      url={https://arxiv.org/abs/2604.19550},\n      note={Accepted at ICLR 2027},\n}"
   },
   "paper-16": {
     "source": "arXiv 2601.03153",
