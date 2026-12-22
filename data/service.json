@@ -65,8 +65,8 @@
   "invited_talks": [
     {
       "date": "2025-10-31",
-      "title": "Reasoning-Enhanced Recommendation",
-      "title_zh": "推理增强推荐",
+      "title": "Enhancing Recommender Systems with Implicit Reasoning",
+      "title_zh": "基于隐式推理增强的推荐系统研究",
       "host": "Kuaishou",
       "location": "Beijing Yuan Center (北京元中心)"
     },

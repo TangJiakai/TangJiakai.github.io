@@ -9,8 +9,11 @@ from datetime import datetime
 from zoneinfo import ZoneInfo
 
 ROOT=Path(__file__).resolve().parents[1]
+content_date='2026-12-22'
+content_label=datetime.fromisoformat(content_date).strftime('%B %d, %Y')
 style_version=sha256((ROOT/'assets/style.css').read_bytes()).hexdigest()[:12]
 favicon_version=sha256((ROOT/'assets/favicon.svg').read_bytes()).hexdigest()[:12]
+cv_version=sha256((ROOT/'assets/Jiakai-Tang-CV.pdf').read_bytes()).hexdigest()[:12]
 script_version=sha256((ROOT/'assets/site.js').read_bytes()).hexdigest()[:12]
 papers=json.loads((ROOT/'data/publications.json').read_text())
 def publication_priority(p):
@@ -246,7 +249,7 @@ html=f'''<!doctype html>
 <a class="skip-link" href="#main">Skip to content</a>
 <header class="masthead"><div class="nav-wrap">
   <a class="brand" href="index.html">Jiakai Tang</a>
-  <nav aria-label="Main navigation"><div class="nav-sections">{navhtml}</div><a class="nav-cv" href="assets/Jiakai-Tang-CV.pdf" target="_blank" rel="noopener" title="View CV in a new tab">CV</a><button type="button" class="theme-toggle" aria-label="Switch to dark mode" title="Switch theme"><svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5Z"/></svg><svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6"/></svg></button></nav>
+  <nav aria-label="Main navigation"><div class="nav-sections">{navhtml}</div><a class="nav-cv" href="assets/Jiakai-Tang-CV.pdf?v={cv_version}" target="_blank" rel="noopener" title="View CV in a new tab">CV</a><button type="button" class="theme-toggle" aria-label="Switch to dark mode" title="Switch theme"><svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5Z"/></svg><svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6"/></svg></button></nav>
 </div></header>
 <div class="page-layout">
   <aside class="profile" aria-label="Profile">
@@ -356,7 +359,7 @@ html=f'''<!doctype html>
         {''.join(review_rows)}
       </div>
     </section>
-    <footer><span>© 2026 Jiakai Tang · Last updated December 18, 2026</span><a href="#about">Back to top ↑</a></footer>
+    <footer><span>© 2026 Jiakai Tang · Last updated {content_label}</span><a href="#about">Back to top ↑</a></footer>
   </main>
 </div>
 </body>
@@ -461,7 +464,7 @@ pages={
 for filename,(label,body,description) in pages.items():
     url='https://tangjiakai.github.io/'+('' if filename=='index.html' else filename)
     title='Jiakai Tang · 唐嘉凯' if filename=='index.html' else f'{label} · Jiakai Tang'
-    footer='<footer><span>© 2026 Jiakai Tang · Last updated October 24, 2026</span><a href="#main">Back to top ↑</a></footer>'
+    footer=f'<footer><span>© 2026 Jiakai Tang · Last updated {content_label}</span><a href="#main">Back to top ↑</a></footer>'
     page=re.sub(r'<main id="main">.*?</main>',lambda _: '<main id="main">'+body+footer+'</main>',html,flags=re.S)
     page=page.replace(f'<a href="{filename}">{label}</a>',f'<a href="{filename}" class="active" aria-current="page">{label}</a>')
     page=re.sub(r'<title>.*?</title>',f'<title>{title}</title>',page)
@@ -474,6 +477,6 @@ for filename,(label,body,description) in pages.items():
     ]:
         page=re.sub(pattern,lambda _,replacement=replacement:replacement,page)
     (ROOT/filename).write_text(page)
-urls=''.join('<url><loc>https://tangjiakai.github.io/'+('' if filename=='index.html' else filename)+'</loc><lastmod>2026-12-18</lastmod></url>' for filename in pages)
+urls=''.join('<url><loc>https://tangjiakai.github.io/'+('' if filename=='index.html' else filename)+'</loc><lastmod>'+content_date+'</lastmod></url>' for filename in pages)
 (ROOT/'sitemap.xml').write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+urls+'</urlset>\n')
 print(f'Built {len(pages)} pages: {len(papers)} publications, {len(patents)} patents, {len(gallery_items)} photos.')

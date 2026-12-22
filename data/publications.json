@@ -46,7 +46,7 @@
   },
   {
     "venue": "ICLR 2027",
-    "badge": "",
+    "badge": "CCF-A",
     "title": "UserArena: Benchmarking Interactive User Simulation for Long-Horizon Shopping Agents",
     "authors": "Jujia Zhao†, Jiakai Tang†, Jing Yu†, Wen Chen, Jian Wu, Han Zhu, Fei Sun, Suzan Verberne, Zhaochun Ren",
     "link": "https://arxiv.org/abs/2610.30932",
@@ -200,7 +200,7 @@
   },
   {
     "venue": "ICLR 2027",
-    "badge": "",
+    "badge": "CCF-A",
     "title": "LoopCTR: Unlocking the Loop Scaling Power for Click-Through Rate Prediction",
     "authors": "Jiakai Tang, Runfeng Zhang, Weiqiu Wang, Yifei Liu, Chuan Wang, Xu Chen, Yeqiu Yang, Jian Wu, Yuning Jiang, Bo Zheng",
     "link": "https://arxiv.org/abs/2604.19550",
