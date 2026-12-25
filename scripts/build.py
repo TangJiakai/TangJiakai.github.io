@@ -9,7 +9,7 @@ from datetime import datetime
 from zoneinfo import ZoneInfo
 
 ROOT=Path(__file__).resolve().parents[1]
-content_date='2026-12-24'
+content_date='2026-12-25'
 content_label=datetime.fromisoformat(content_date).strftime('%B %d, %Y')
 style_version=sha256((ROOT/'assets/style.css').read_bytes()).hexdigest()[:12]
 favicon_version=sha256((ROOT/'assets/favicon.svg').read_bytes()).hexdigest()[:12]
