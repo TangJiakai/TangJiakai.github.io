@@ -21,6 +21,14 @@
     "category": "university"
   },
   {
+    "date": "2025–2026",
+    "title": "Outstanding Innovative Talents Cultivation Program",
+    "detail": "Renmin University of China · Two years of doctoral research funding",
+    "chinese": "拔尖创新人才培育资助计划",
+    "highlight": true,
+    "category": "university"
+  },
+  {
     "date": "2023–2025",
     "title": "Academic Excellence Scholarship",
     "detail": "Renmin University of China",
@@ -123,6 +131,14 @@
     "chinese": "全国高校计算机能力挑战赛程序设计赛决赛一等奖",
     "highlight": false,
     "category": "competition"
+  },
+  {
+    "date": "2022",
+    "title": "Professor Zhao Shimei Scholarship",
+    "detail": "Wuhan University of Technology · Undergraduate",
+    "chinese": "赵师梅教授奖学金",
+    "highlight": true,
+    "category": "university"
   },
   {
     "date": "2022",

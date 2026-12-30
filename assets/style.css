@@ -279,6 +279,7 @@ footer { border-top:1px solid var(--line); padding:20px 0 28px; font-size:11px; 
   .company-logo--noah img { width:48px; height:48px; }
 .company-logo--kuaishou img { width:40px; height:40px; }
   .company-logo--wechat img { width:40px; height:36px; }
+  .honors-list .award-text { display:block; text-wrap:balance; }
   .honor-cn { display:block; margin:3px 0 0; }
   footer { font-size:10px; }
 }
